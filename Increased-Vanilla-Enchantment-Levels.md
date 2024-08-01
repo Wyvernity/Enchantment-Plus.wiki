@@ -2,7 +2,7 @@ The data pack increases maximum levels of the vanilla enchantments to the **doub
 
 ![](https://i.imgur.com/Zj4gcua.gif)
 
-### Enchantment Maximum Levels
+### List of Maximum Levels
 
 - Bane of Arthropods: **10**
 - Blast Protection: **7**
