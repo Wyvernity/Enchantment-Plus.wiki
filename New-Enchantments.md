@@ -1,4 +1,4 @@
-The data pack adds following enchantments to improve gameplay experience;
+The data pack 44 new enchantments to improve gameplay experience;
 
 ### Amplified Shot
 **Type**: Normal  
