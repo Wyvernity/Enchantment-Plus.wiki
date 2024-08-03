@@ -116,7 +116,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 4  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Armor  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The base cooldown is 30 seconds at level 1. Each additional level decreases the cooldown by 1 second.  
 
@@ -126,7 +126,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 3  
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Chestplate, Elytra  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The size is increased by 50% per level.
 
@@ -136,7 +136,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 3  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Chestplate, Elytra  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** -
 
@@ -146,7 +146,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 5  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident, Brush, Flint and Steel, Shears  
-**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Can be obtained from:** Enchanting Table, Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The entity reach distance is increased by +0.5 block per level.   
 
@@ -176,7 +176,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 3  
 **Enchantment Cost:** 8  
 **Can be applied to:** Trident  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Channeling, Riptide  
 **Details:** Hitting an entity damages the victim and sends them flying. Hitting a block deals no damage. Instead, the knockback of the explosion is significantly increased which makes it excellent for self-boosting.
 
@@ -186,7 +186,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 1  
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Helmet  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** -
 
@@ -196,7 +196,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 1  
 **Enchantment Cost:** 2  
 **Can be applied to:** Any Helmet  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** Feeds the user only with proper food. Highest value food will be eaten first. May waste half hunger bar of food at max.
 
@@ -216,7 +216,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 5  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Armor  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The maximum health is increased by +1 heart per level.
 
@@ -266,7 +266,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 4  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Boots  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Depth Strider, Frost Walker  
 **Details:** The base area of conversion is 3 blocks. Additional levels increase the radius by 1. Unlike Frost Walker, Lava is converted into basalt permanently.
 
@@ -286,7 +286,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 3  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** - 
 
@@ -296,7 +296,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 4  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The chance of dropping is +2.5% per level. The amount of emeralds dropped is 1-2 and is affected by Looting enchantment. 
 
@@ -326,7 +326,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 3  
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Chestplate, Elytra  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The size is decreased by 25% per level. 
 
@@ -336,7 +336,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 1  
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Chestplate  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** -
 
@@ -346,7 +346,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 3  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Swirling  
 **Details:** One level triples, two levels quadruples and three levels quintuples the damage. Drained life on attack is 0.5 heart.
 
@@ -366,7 +366,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 5  
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Soul Rend  
 **Details:** The chance of swirling attack is +4% per level. The swirling attack radius is 5 blocks. Attacking a hostile mob will only damage hostile mobs. Attacking a neutral mob (Enderman, Piglin for example) will only damage neutral mobs that are angry towards the user. Attacking a passive mob will only damage passive mobs that are not owned by the user. This will not trigger most on-hit effects.
 
@@ -376,7 +376,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 1  
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Armor  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** -
 
@@ -406,7 +406,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Maximum Level:** 3  
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
-**Can be obtained from:** Loot Chests, Villager Trades  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Cleansing, Weakening  
 **Details:** The chance of leeching is 20% on all levels. The amount of life leeched is +0.5 heart per level.
 
