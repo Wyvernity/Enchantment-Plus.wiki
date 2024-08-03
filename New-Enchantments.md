@@ -22,13 +22,13 @@ The data pack adds following enchantments to improve gameplay experience;
 
 ### Blessing of Kings
 **Type**: Masterwork  
-**Description:** Increases damage significantly, regardless of mob type.  
+**Description:** Increases damage significantly.  
 **Maximum Level:** 3  
 **Enchantment Cost:** 16  
 **Can be applied to:** Any Axe, Any Sword, Mace, Trident  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Combustion, Retribution, Torment, Voidfused  
-**Details:** Damage increase is +5 per level. When compared with Sharpness at max levels, this grants about 3x more damage.
+**Details:** The damage is increased by +5 per level. When compared with Sharpness at max levels, this grants about 3x more damage.
 
 ### Block Reach
 **Type**: Normal  
@@ -38,7 +38,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Can be applied to:** Any Mining Tool, Any Sword  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
-**Details:** The block reach distance is increased by +1 per level.
+**Details:** The block reach distance is increased by +1 block per level.
 
 ### Cleansing
 **Type**: Normal  
@@ -58,7 +58,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Retribution, Torment, Voidfused  
-**Details:** Damage increase is +1.5 per level. This makes it equal to Blessing of Kings at max levels. However, it requires the victim to be on fire.
+**Details:** The damage is increased by +1.5 per level. This makes it equal to Blessing of Kings at max levels. However, it requires the victim to be on fire.
 
 ### Compressing
 **Type**: Normal  
@@ -118,7 +118,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Can be applied to:** Any Armor  
 **Can be obtained from:** Loot Chests, Villager Trades  
 **Incompatibilities:** -  
-**Details:** Base cooldown is 30 seconds at level 1. Each additional level in total decreases the cooldown by 1 second.  
+**Details:** The base cooldown is 30 seconds at level 1. Each additional level decreases the cooldown by 1 second.  
 
 ### Enlarged
 **Type**: Normal  
@@ -148,7 +148,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident, Brush, Flint and Steel, Shears  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
-**Details:** The entity reach distance is increased by +0.5 per level.   
+**Details:** The entity reach distance is increased by +0.5 block per level.   
 
 ### Eternity
 **Type**: Masterwork  
@@ -218,6 +218,228 @@ The data pack adds following enchantments to improve gameplay experience;
 **Can be applied to:** Any Armor  
 **Can be obtained from:** Loot Chests, Villager Trades  
 **Incompatibilities:** -  
-**Details:** Maximum health is increased by a heart per level.
+**Details:** The maximum health is increased by +1 heart per level.
 
 ### Hero's Landing
+**Type**: Masterwork  
+**Description:** Completely negates fall damage.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 16  
+**Can be applied to:** Any Boots  
+**Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
+**Incompatibilities:** -  
+**Details:** -
+
+### High Step
+**Type**: Normal  
+**Description:** Increases step height.  
+**Maximum Level:** 5  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Boots  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** The step height is increased by +0.5 block per level.  
+
+### Icy
+**Type**: Normal  
+**Description:** Grants a chance to slow the victim down on hit.  
+**Maximum Level:** 10  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** Decaying, Fire Aspect, Venomous  
+**Details:** The chance is +4% per level. The victim will be slowed down by 60% for 5 seconds. 
+
+### Indestructible
+**Type**: Masterwork  
+**Description:** The item no longer takes durability damage.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 16  
+**Can be applied to:** Any Item with Durability  
+**Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
+**Incompatibilities:** -  
+**Details:** -
+
+### Lava Walker
+**Type**: Normal  
+**Description:** Converts lava below user's feet into basalt blocks permanently.  
+**Maximum Level:** 4  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Boots  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** Depth Strider, Frost Walker  
+**Details:** The base area of conversion is 3 blocks. Additional levels increase the radius by 1. Unlike Frost Walker, Lava is converted into basalt permanently.
+
+### Leaping  
+**Type**: Normal  
+**Description:** Increases jump height.  
+**Maximum Level:** 3  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Boots  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** The jump height is increased by +1 block per level. This is granted as jump boost effect.
+
+### Lightweight
+**Type**: Sacrificial  
+**Description:** Grants +15% attack speed and -15% attack damage per level.  
+**Maximum Level:** 3  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** - 
+
+### Prosperous
+**Type**: Normal  
+**Description:** Killed mobs have a chance to drop emeralds on death.  
+**Maximum Level:** 4  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** The chance of dropping is +2.5% per level. The amount of emeralds dropped is 1-2 and is affected by Looting enchantment. 
+
+### Retribution
+**Type**: Normal  
+**Description:** Increases damage against Raid mobs.  
+**Maximum Level:** 10  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Torment, Voidfused  
+**Details:** The damage is increased by +2.5 per level. The Raid mobs are Evoker, Pillager, Ravager, Vindicator, Illusioner and Witch.
+
+### Shock Dampener
+**Type**: Masterwork  
+**Description:** Completely negates damage from kinetic energy, falling stalactites, anvils and blocks.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 16  
+**Can be applied to:** Any Helmet  
+**Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
+**Incompatibilities:** -  
+**Details:** - 
+
+### Shrinked
+**Type**: Normal  
+**Description:** Decreases the size of the user.  
+**Maximum Level:** 3  
+**Enchantment Cost:** 8  
+**Can be applied to:** Any Chestplate, Elytra  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** The size is decreased by 25% per level. 
+
+### Soaring
+**Type**: Normal  
+**Description:** Grants slow falling.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 8  
+**Can be applied to:** Any Chestplate  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** -
+
+### Soul Rend
+**Type**: Sacrificial  
+**Description:** Attacking drains life from the user to grant one soul stack. At 5 stacks, souls are channeled into the next attack, multiplying the damage.  
+**Maximum Level:** 3  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** Swirling  
+**Details:** One level triples, two levels quadruples and three levels quintuples the damage. Drained life on attack is 0.5 heart.
+
+### Steadfast Spikes
+**Type**: Normal  
+**Description:** Increases knockback resistance.  
+**Maximum Level:** 4  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Boots  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** The knockback resistance is increased by +15% per level. Combine with full netherite armor set to achieve 100% knockback resistance.
+
+### Swirling
+**Type**: Normal  
+**Description:** Attacking grants a chance to cause a swirling attack, damaging all enemies around the victim.  
+**Maximum Level:** 5  
+**Enchantment Cost:** 8  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** Soul Rend  
+**Details:** The chance of swirling attack is +4% per level. The swirling attack radius is 5 blocks. Attacking a hostile mob will only damage hostile mobs. Attacking a neutral mob (Enderman, Piglin for example) will only damage neutral mobs that are angry towards the user. Attacking a passive mob will only damage passive mobs that are not owned by the user. This will not trigger most on-hit effects.
+
+### Thermal Plating
+**Type**: Normal  
+**Description:** Grants fire resistance when all armor pieces are enchanted.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 8  
+**Can be applied to:** Any Armor  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** -
+
+### Torment
+**Type**: Normal  
+**Description:** Increases damage against Nether based mobs.  
+**Maximum Level:** 10  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Voidfused  
+**Details:** The damage is increased by +2.5 per level. The Nether mobs are Blaze, Enderman, Ghast, Hoglin, Magma Cube, Piglin, Piglin Brute, Skeleton, Strider, Wither, Wither Skeleton, Zombified Piglin and Zoglin.
+
+### Traveler
+**Type**: Normal  
+**Description:** Increases movement speed.  
+**Maximum Level:** 5  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Leggings  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** The movement speed is increased by +20% per level.
+
+### Vampiric Bite
+**Type**: Normal  
+**Description:** Grants a chance to leech life from the victim on hit.  
+**Maximum Level:** 3  
+**Enchantment Cost:** 8  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** Cleansing, Weakening  
+**Details:** The chance of leeching is 20% on all levels. The amount of life leeched is +0.5 heart per level.
+
+### Venomous
+**Type**: Normal  
+**Description:** Grants a chance to inflict poison to the victim on hit.  
+**Maximum Level:** 10  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** Decaying, Fire Aspect, Icy  
+**Details:** The chance is +4% per level. Poison will be inflicted for 5 seconds at level 5.  
+
+### Voidfused
+**Type**: Normal  
+**Description:** Increases damage against End based mobs.  
+**Maximum Level:** 10  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Torment  
+**Details:** The damage is increased by +2.5 per level. The End mobs are Ender Dragon, Enderman, Endermite and Shulker. 
+
+### Weakening
+**Type**: Normal  
+**Description:** Grants a chance to weaken to the victim on hit.  
+**Maximum Level:** 10  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** Cleansing, Vampiric Bite  
+**Details:** The chance is +4% per level. Weakness will be inflicted for 5 seconds at level 1.
+
+> [!NOTE]
+> Most enchantments are made mutually exclusive so the items can have only one of each damage increasing enchantment,  
+> offensive on-hit enchantment, defensive on-hit enchantment and special on-hit enchantment.
