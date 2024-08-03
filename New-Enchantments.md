@@ -441,5 +441,4 @@ The data pack adds following enchantments to improve gameplay experience;
 **Details:** The chance is +4% per level. Weakness will be inflicted for 5 seconds at level 1.
 
 > [!NOTE]
-> Most enchantments are made mutually exclusive so the items can have only one of each damage increasing enchantment,  
-> offensive on-hit enchantment, defensive on-hit enchantment and special on-hit enchantment.
+> Most enchantments are made mutually exclusive so the items can have only one of each damage increasing enchantment, offensive on-hit enchantment, defensive on-hit enchantment and special on-hit enchantment.
