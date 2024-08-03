@@ -58,7 +58,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Retribution, Torment, Voidfused  
-**Details:** The damage is increased by +1.5 per level. This makes it equal to Blessing of Kings at max levels. However, it requires the victim to be on fire.
+**Details:** The damage is increased by +1.5 per level. Synergizes greatly with Fire Aspect and Flame enchantments.
 
 ### Compressing
 **Type**: Normal  
@@ -178,7 +178,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Can be applied to:** Trident  
 **Can be obtained from:** Loot Chests, Villager Trades  
 **Incompatibilities:** Channeling, Riptide  
-**Details:** Hitting an entity damages the victim and sends them flying. Hitting a block deals no damage. Instead, the knockback of the explosion is significantly increased. 
+**Details:** Hitting an entity damages the victim and sends them flying. Hitting a block deals no damage. Instead, the knockback of the explosion is significantly increased which is excellent for self-boosting.
 
 ### Eyes of Owl
 **Type**: Normal  
