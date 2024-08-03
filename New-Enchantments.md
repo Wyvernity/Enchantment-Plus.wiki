@@ -178,7 +178,7 @@ The data pack adds following enchantments to improve gameplay experience;
 **Can be applied to:** Trident  
 **Can be obtained from:** Loot Chests, Villager Trades  
 **Incompatibilities:** Channeling, Riptide  
-**Details:** Hitting an entity damages the victim and sends them flying. Hitting a block deals no damage. Instead, the knockback of the explosion is significantly increased which is excellent for self-boosting.
+**Details:** Hitting an entity damages the victim and sends them flying. Hitting a block deals no damage. Instead, the knockback of the explosion is significantly increased which makes it excellent for self-boosting.
 
 ### Eyes of Owl
 **Type**: Normal  
