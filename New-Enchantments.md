@@ -432,7 +432,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 
 ### Weakening
 **Type**: Normal  
-**Description:** Grants a chance to weaken to the victim on hit.  
+**Description:** Grants a chance to weaken the victim on hit.  
 **Maximum Level:** 10  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
