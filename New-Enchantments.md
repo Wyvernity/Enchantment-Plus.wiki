@@ -175,7 +175,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Description:** Multiplies experience gain.  
 **Maximum Level:** 5  
 **Enchantment Cost:** 4  
-**Can be applied to:** Any Sword, Any Pickaxe, Any Axe, Any Shovel, Any Hoe, Mace, Trident, Bow, Crossbow
+**Can be applied to:** Any Sword, Any Pickaxe, Any Axe, Any Shovel, Any Hoe, Mace, Trident, Bow, Crossbow   
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The amount of experience gained is multiplied by _level + 1_. 
@@ -309,7 +309,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Description:** Killed mobs have a chance to drop emeralds on death.  
 **Maximum Level:** 4  
 **Enchantment Cost:** 4  
-**Can be applied to:** Any Sword, Any Axe, Mace, Trident, Bow, Crossbow
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident, Bow, Crossbow   
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The chance of dropping is +2.5% per level. The amount of emeralds dropped is 1-2 and is affected by Looting enchantment. 
@@ -369,7 +369,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Description:** Attacking drains life from the user to grant one soul stack. At 5 stacks, souls are channeled into the next attack, multiplying the damage.  
 **Maximum Level:** 3  
 **Enchantment Cost:** 4  
-**Can be applied to:** Any Sword, Any Axe, Mace, Trident, Bow, Crossbow
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident, Bow, Crossbow   
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Swirling  
 **Details:** One level triples, two levels quadruples and three levels quintuples the damage. Drained life on attack is 0.5 heart.
