@@ -13,12 +13,12 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 ### Beheading
 **Type**: Normal  
 **Description:** Grants a chance to behead the victim on death, making them drop their head/skull. This also works on players.  
-**Maximum Level:** 5  
+**Maximum Level:** 10  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Axe  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
-**Details:** The chance of beheading is +8% per level. Only works for vanilla heads/skulls. Will not work on baby mobs. 
+**Details:** The chance of beheading is +4% per level. Only works for vanilla heads/skulls. Will not work on baby mobs. 
 
 ### Blessing of Kings
 **Type**: Masterwork  
@@ -47,7 +47,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Vampiric Bite, Weakening  
+**Incompatibilities:** Devouring, Icy, Vampiric Bite, Weakening  
 **Details:** The chance of clearing effects is +4% per level. Only works on vanilla negative effects including Bad Luck, Blindness, Darkness, Hunger, Infested, Levitation, Mining Fatigue, Nausea, Oozing, Poison, Slowness, Weakness, Weaving, Wind Charged and Wither.
 
 ### Combustion
@@ -107,7 +107,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Fire Aspect, Icy, Venomous  
+**Incompatibilities:** Fire Aspect, Venomous  
 **Details:** The chance is +4% per level. Wither effect is inflicted for 5 seconds at level 2.
 
 ### Deflect
@@ -119,6 +119,16 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The base cooldown is 30 seconds at level 1. Each additional level decreases the cooldown by 1 second.  
+
+### Devouring
+**Type**: Normal  
+**Description:** Grants a chance to consume the remainings of the victim on death, feeding the user. 
+**Maximum Level:** 10  
+**Enchantment Cost:** 8  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
+**Incompatibilities:** Cleansing, Icy, Vampiric Bite and Weakening 
+**Details:** The chance is +4% per level and the amount of hunger restored is 1 bar. Only works on melee attack non-baby mobs kills.  
 
 ### Enlarged
 **Type**: Normal  
@@ -165,7 +175,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Description:** Multiplies experience gain.  
 **Maximum Level:** 5  
 **Enchantment Cost:** 4  
-**Can be applied to:** Any Sword, Any Pickaxe, Any Axe, Any Shovel, Any Hoe, Mace, Trident  
+**Can be applied to:** Any Sword, Any Pickaxe, Any Axe, Any Shovel, Any Hoe, Mace, Trident, Bow, Crossbow
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The amount of experience gained is multiplied by _level + 1_. 
@@ -199,6 +209,10 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** Feeds the user only with proper food. Highest value food will be eaten first. May waste half hunger bar of food at max.
+   The enchantment also feeds the user when they take damage from an entity with conditions below:
+-   This will only feed the user if their both health and hunger are not full.
+-   In this case, hunger value of the food will be ignored.
+-   This is made so that the user is always kept regenerating while fighting.
 
 ### Flight Extender
 **Type**: Normal  
@@ -247,7 +261,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Decaying, Fire Aspect, Venomous  
+**Incompatibilities:** Decaying, Devouring, Fire Aspect, Venomous  
 **Details:** The chance is +4% per level. The victim will be slowed down by 60% for 5 seconds. 
 
 ### Indestructible
@@ -295,7 +309,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Description:** Killed mobs have a chance to drop emeralds on death.  
 **Maximum Level:** 4  
 **Enchantment Cost:** 4  
-**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident, Bow, Crossbow
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The chance of dropping is +2.5% per level. The amount of emeralds dropped is 1-2 and is affected by Looting enchantment. 
@@ -340,15 +354,35 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Incompatibilities:** -  
 **Details:** -
 
+### Soul Exchange
+**Type**: Sacrificial  
+**Description:** Every 6 seconds, the user's life is drained to grant a soul stack.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Leggings 
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
+**Incompatibilities:** -  
+**Details:** Drained life is 0.5 heart. This will continue until the user is at maximum amount of souls. Default maximum soul capacity is 5.
+
 ### Soul Rend
 **Type**: Sacrificial  
 **Description:** Attacking drains life from the user to grant one soul stack. At 5 stacks, souls are channeled into the next attack, multiplying the damage.  
 **Maximum Level:** 3  
 **Enchantment Cost:** 4  
-**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident, Bow, Crossbow
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Swirling  
 **Details:** One level triples, two levels quadruples and three levels quintuples the damage. Drained life on attack is 0.5 heart.
+
+### Soul Reserves
+**Type**: Normal  
+**Description:** Increases user's maximum soul capacity.  
+**Maximum Level:** 3  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Chestplate  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
+**Incompatibilities:** -  
+**Details:** Increases user's maximum soul capacity by 5 per level. By default, max soul capacity is 5. This enchantment has no effect by itself. It is supposed to be used alongside with other soul related enchantments.
 
 ### Steadfast Spikes
 **Type**: Normal  
@@ -363,7 +397,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 ### Swirling
 **Type**: Normal  
 **Description:** Attacking grants a chance to cause a swirling attack, damaging all enemies around the victim.  
-**Maximum Level:** 5  
+**Maximum Level:** 10  
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
@@ -407,7 +441,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
-**Incompatibilities:** Cleansing, Weakening  
+**Incompatibilities:** Cleansing, Devouring, Icy, Weakening  
 **Details:** The chance of leeching is 20% on all levels. The amount of life leeched is +0.5 heart per level.
 
 ### Venomous
@@ -417,7 +451,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Decaying, Fire Aspect, Icy  
+**Incompatibilities:** Decaying, Fire Aspect
 **Details:** The chance is +4% per level. Poison will be inflicted for 5 seconds at level 5.  
 
 ### Voidfused
@@ -437,7 +471,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Cleansing, Vampiric Bite  
+**Incompatibilities:** Cleansing, Devouring, Icy, Vampiric Bite  
 **Details:** The chance is +4% per level. Weakness will be inflicted for 5 seconds at level 1.
 
 > [!NOTE]
