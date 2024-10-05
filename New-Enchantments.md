@@ -127,7 +127,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 8  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
-**Incompatibilities:** Cleansing, Icy, Vampiric Bite and Weakening 
+**Incompatibilities:** Cleansing, Icy, Vampiric Bite and Weakening   
 **Details:** The chance is +4% per level and the amount of hunger restored is 1 bar. Only works on melee attack non-baby mobs kills.  
 
 ### Enlarged
