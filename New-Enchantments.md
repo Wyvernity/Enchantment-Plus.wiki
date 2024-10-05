@@ -1,4 +1,4 @@
-The data pack adds 44 new enchantments to improve gameplay experience;
+The data pack adds 47 new enchantments to improve gameplay experience;
 
 ### Amplified Shot
 **Type**: Normal  
@@ -359,7 +359,7 @@ The data pack adds 44 new enchantments to improve gameplay experience;
 **Description:** Every 6 seconds, the user's life is drained to grant a soul stack.  
 **Maximum Level:** 1  
 **Enchantment Cost:** 4  
-**Can be applied to:** Any Leggings 
+**Can be applied to:** Any Leggings  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** Drained life is 0.5 heart. This will continue until the user is at maximum amount of souls. Default maximum soul capacity is 5.
