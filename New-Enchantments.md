@@ -1,4 +1,14 @@
-The data pack adds 47 new enchantments to improve gameplay experience;
+The data pack adds 50 new enchantments to improve gameplay experience;
+
+### Air Burst
+**Type**: Normal  
+**Description:** Allows jumping mid-air.  
+**Maximum Level:** 3  
+**Enchantment Cost:** 4  
+**Can be applied to:** Any Boots  
+**Can be obtained from:** Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** Additional levels grant extra jumps.  
 
 ### Amplified Shot
 **Type**: Normal  
@@ -88,7 +98,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Item with Durability  
 **Can be obtained from:** Loot Chests, Villager Trades  
 **Incompatibilities:** -  
-**Details:** -
 
 ### Curse of Clumsiness
 **Type**: Curse  
@@ -98,7 +107,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Item with Durability  
 **Can be obtained from:** Loot Chests, Villager Trades  
 **Incompatibilities:** -  
-**Details:** -  
 
 ### Decaying
 **Type**: Normal  
@@ -130,6 +138,16 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Incompatibilities:** Cleansing, Icy, Vampiric Bite and Weakening   
 **Details:** The chance is +4% per level and the amount of hunger restored is 1 bar. Only works on melee attack non-baby mob kills.  
 
+### Divine Hunter
+**Type**: Masterwork  
+**Description:** Converts spectral arrows into beams of light that can penetrate through objects and deal damage.  
+**Maximum Level:** 4  
+**Enchantment Cost:** 16  
+**Can be applied to:** Bow   
+**Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
+**Incompatibilities:** -  
+**Details:** Mob damage: 4 hearts (8 hitpoints), Player damage: 2 hearts (4 hitpoints). This applies Glowing effect to the targets for 2 seconds. Additionally, inflicts Slowness effect to non-player targets for 2 seconds. When a target is killed, applies Glowing effect for 2 seconds to all possible targets within light beam reach. The beam of light travels 10 blocks per level, then disappears. Only works on spectral arrows with fully charged shots.  
+
 ### Enlarged
 **Type**: Normal  
 **Description:** Increases the size of the user.  
@@ -148,7 +166,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Chestplate, Elytra  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
-**Details:** -
 
 ### Entity Reach
 **Type**: Normal  
@@ -168,7 +185,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Bow  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** Infinity  
-**Details:** -  
 
 ### Experience Boost
 **Type**: Normal  
@@ -198,7 +214,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Helmet  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
-**Details:** -
 
 ### Feeding Module
 **Type**: Normal  
@@ -242,7 +257,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Boots  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
-**Details:** -
 
 ### High Step
 **Type**: Normal  
@@ -272,7 +286,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Item with Durability  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
-**Details:** -
 
 ### Lava Walker
 **Type**: Normal  
@@ -302,7 +315,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
-**Details:** - 
 
 ### Prosperous
 **Type**: Normal  
@@ -313,6 +325,16 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** The chance of dropping is +2.5% per level. The amount of emeralds dropped is 1-2 and is affected by Looting enchantment. 
+
+### Radiance Gust
+**Type**: Masterwork  
+**Description:** Trident deals continuous area of effect damage while in charging stance.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 16  
+**Can be applied to:** Trident   
+**Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
+**Incompatibilities:** -  
+**Details:** Damage amount: 1 heart (2 hitpoints), Damage radius: 5 blocks, Damage interval: 0.5 seconds (10 ticks). The item takes 1 durability damage for each use. Durability loss can be negated with other enchantments such as Unbreaking and Indestructible.  
 
 ### Retribution
 **Type**: Normal  
@@ -332,7 +354,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Helmet  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
-**Details:** - 
 
 ### Shrinked
 **Type**: Normal  
@@ -352,7 +373,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Chestplate  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
-**Details:** -
 
 ### Soul Exchange
 **Type**: Sacrificial  
@@ -412,7 +432,6 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Armor  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
-**Details:** -
 
 ### Torment
 **Type**: Normal  
@@ -451,7 +470,7 @@ The data pack adds 47 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Decaying, Fire Aspect
+**Incompatibilities:** Decaying, Fire Aspect  
 **Details:** The chance is +4% per level. Poison will be inflicted for 5 seconds at level 5.  
 
 ### Voidfused
