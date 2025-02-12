@@ -146,7 +146,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Can be applied to:** Bow   
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
-**Details:** Mob damage: 4 hearts (8 hitpoints), Player damage: 2 hearts (4 hitpoints). This applies Glowing effect to the targets for 2 seconds. Additionally, inflicts Slowness effect to non-player targets for 2 seconds. When a target is killed, applies Glowing effect for 2 seconds to all possible targets within light beam reach. The beam of light travels 10 blocks per level, then disappears. Only works on spectral arrows with fully charged shots.  
+**Details:** Mob damage: 4 hearts (8 hitpoints), Player damage: 2 hearts (4 hitpoints). This applies Glowing effect to the targets for 2 seconds. Additionally, inflicts Slowness effect to non-player targets for 2 seconds. Hunter's Eye triggers when a target is killed, applying Glowing effect for 2 seconds to all possible targets within light beam reach. The beam of light travels 10 blocks per level, then disappears. Only works on spectral arrows with fully charged shots.  
 
 ### Enlarged
 **Type**: Normal  
