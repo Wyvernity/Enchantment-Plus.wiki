@@ -1,4 +1,4 @@
-The data pack adds 50 new enchantments to improve gameplay experience;
+The data pack adds 54 new enchantments to improve gameplay experience;
 
 ### Air Burst
 **Type**: Normal  
