@@ -8,7 +8,7 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Boots  
 **Can be obtained from:** Loot Chests, Villager Trades  
 **Incompatibilities:** -  
-**Details:** Additional levels grant extra jumps.  
+**Details:** Additional levels grant extra jumps. This will not trigger while flying with an elytra or in creative mode.  
 
 ### Amplified Shot
 **Type**: Normal  
@@ -126,7 +126,7 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Armor  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
-**Details:** The base cooldown is 30 seconds at level 1. Each additional level decreases the cooldown by 1 second.  
+**Details:** The base cooldown is 30 seconds at level 1. Each additional level decreases the cooldown by 1 second, down to 15 seconds cooldown.  
 
 ### Devouring
 **Type**: Normal  
@@ -224,6 +224,7 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Helmet  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
+**Details:** Every 4 seconds, night vision effect will be granted for 17 seconds.
 
 ### Feeding Module
 **Type**: Normal  
@@ -315,7 +316,7 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Boots  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
-**Details:** The jump height is increased by +1 block per level. This is granted as jump boost effect.
+**Details:** The jump height and safe fall distance is increased by +1 block per level.
 
 ### Lightweight
 **Type**: Sacrificial  
@@ -413,6 +414,7 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Chestplate  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
+**Details:** Every 4 seconds, slow falling effect will be granted for 17 seconds.
 
 ### Soul Exchange
 **Type**: Sacrificial  
@@ -472,6 +474,7 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Can be applied to:** Any Armor  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
+**Details:** Every 4 seconds, fire resistance effect will be granted for 17 seconds.
 
 ### Torment
 **Type**: Normal  
