@@ -4,7 +4,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Allows jumping mid-air.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Boots  
 **Can be obtained from:** Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -14,7 +14,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases arrow damage by consuming additional arrows from the inventory.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Crossbow  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -24,7 +24,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants a chance to behead the victim on death, making them drop their head/skull. This also works on players.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Axe  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -34,17 +34,17 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Masterwork  
 **Description:** Increases damage significantly.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 16  
+**Enchantment Cost:** 8  
 **Can be applied to:** Any Axe, Any Sword, Mace, Trident  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
-**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Combustion, Retribution, Torment, Voidfused  
+**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Combustion, Retribution, Torment, Voidfused, Diverse Slayer  
 **Details:** The damage is increased by +5 per level. When compared with Sharpness at max levels, this grants about 3x more damage.
 
 ### Block Reach
 **Type**: Normal  
 **Description:** Increases block reach distance.  
 **Maximum Level:** 5  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Mining Tool, Any Sword  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -54,7 +54,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants a chance to clear all negative effects on the user on hit.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** Devouring, Icy, Vampiric Bite, Weakening  
@@ -64,17 +64,17 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases damage against entities that are on fire.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Retribution, Torment, Voidfused  
+**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Retribution, Torment, Voidfused, Diverse Slayer  
 **Details:** The damage is increased by +1.5 per level. Synergizes greatly with Fire Aspect and Flame enchantments.
 
 ### Compressing
 **Type**: Normal  
 **Description:** Hitting an ore block will compress all the matching ores in the inventory to their block form.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Pickaxe  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -112,7 +112,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants a chance to inflict wither to the victim on hit.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** Fire Aspect, Venomous  
@@ -122,7 +122,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Completely negates one instance of damage with a cooldown.  
 **Maximum Level:** 4  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Armor  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -132,17 +132,27 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants a chance to consume the remainings of the victim on death, feeding the user. 
 **Maximum Level:** 10  
-**Enchantment Cost:** 8  
+**Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Cleansing, Icy, Vampiric Bite and Weakening   
 **Details:** The chance is +4% per level and the amount of hunger restored is 1 bar. Only works on melee attack non-baby mob kills.  
 
+### Diverse Slayer
+**Type**: Normal  
+**Description:** Increases damage against all entities except players.  
+**Maximum Level:** 10  
+**Enchantment Cost:** 1  
+**Can be applied to:** Any Sword, Any Axe, Mace, Trident  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Torment, Voidfused, Retribution  
+**Details:** The damage is increased by +1 per level.
+
 ### Divine Hunter
 **Type**: Masterwork  
 **Description:** Converts spectral arrows into beams of light that can penetrate through objects and deal damage.  
 **Maximum Level:** 4  
-**Enchantment Cost:** 16  
+**Enchantment Cost:** 8  
 **Can be applied to:** Bow   
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
@@ -152,7 +162,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases the size of the user.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 8  
+**Enchantment Cost:** 4  
 **Can be applied to:** Any Chestplate, Elytra  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -162,7 +172,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Sacrificial  
 **Description:** Grants +30% attack damage and -20% armor per level.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Chestplate, Elytra  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -171,7 +181,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases entity reach distance.  
 **Maximum Level:** 5  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident, Brush, Flint and Steel, Shears  
 **Can be obtained from:** Enchanting Table, Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -181,7 +191,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Masterwork  
 **Description:** Prevents all types of arrows from being used.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 16  
+**Enchantment Cost:** 8  
 **Can be applied to:** Bow  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** Infinity  
@@ -190,7 +200,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Multiplies experience gain.  
 **Maximum Level:** 5  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Pickaxe, Any Axe, Any Shovel, Any Hoe, Mace, Trident, Bow, Crossbow   
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -200,7 +210,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Thrown trident creates a non-block breaking explosion upon impact.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 8  
+**Enchantment Cost:** 4  
 **Can be applied to:** Trident  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Channeling, Riptide  
@@ -210,7 +220,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants night vision.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 8  
+**Enchantment Cost:** 4  
 **Can be applied to:** Any Helmet  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -219,7 +229,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Automatically feeds the user with the food in the inventory.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Helmet  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -233,7 +243,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants a chance to retrieve a firework rocket back when used while flying.  
 **Maximum Level:** 5  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Elytra  
 **Can be obtained from:** Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -243,7 +253,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases maximum health.  
 **Maximum Level:** 5  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Armor  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -253,7 +263,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Masterwork  
 **Description:** Completely negates fall damage.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 16  
+**Enchantment Cost:** 8  
 **Can be applied to:** Any Boots  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
@@ -262,7 +272,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases step height.  
 **Maximum Level:** 5  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Boots  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -272,7 +282,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants a chance to slow the victim down on hit.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** Decaying, Devouring, Fire Aspect, Venomous  
@@ -282,7 +292,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Masterwork  
 **Description:** The item no longer takes durability damage.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 16  
+**Enchantment Cost:** 8  
 **Can be applied to:** Any Item with Durability  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
@@ -291,7 +301,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Converts lava below user's feet into basalt blocks permanently.  
 **Maximum Level:** 4  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Boots  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Depth Strider, Frost Walker  
@@ -301,7 +311,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases jump height.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Boots  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -311,16 +321,36 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Sacrificial  
 **Description:** Grants +15% attack speed and -15% attack damage per level.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
+
+### Lumberjack
+**Type**: Normal  
+**Description:** Breaking a log also breaks the rest of the tree.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Axe  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** Compatible with all vanilla trees, including nether and mushroom trees. The enchantment is temporarily disabled while sneaking. The angle of the user affects where the drops will fall. All connected matching blocks within 15x32x15 cubic area centered around the origin block will be broken. These blocks are defined by block tags which can be modified. 
+
+### Ore Excavation
+**Type**: Normal  
+**Description:** Mining an ore also breaks connected matching ores.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Pickaxe  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** Works on all vanilla ores and amethyst cluster. The enchantment is temporarily disabled while sneaking. Block drops will be gathered at the broken block for easier item collecting. All connected matching blocks within 10 blocks circular area centered around the origin block will be broken.  
 
 ### Prosperous
 **Type**: Normal  
 **Description:** Killed mobs have a chance to drop emeralds on death.  
 **Maximum Level:** 4  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident, Bow, Crossbow   
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -330,7 +360,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Masterwork  
 **Description:** Trident deals continuous area of effect damage while in charging stance.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 16  
+**Enchantment Cost:** 8  
 **Can be applied to:** Trident   
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
@@ -340,17 +370,27 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases damage against Raid mobs.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Torment, Voidfused  
+**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Torment, Voidfused, Diverse Slayer  
 **Details:** The damage is increased by +2.5 per level. The Raid mobs are Evoker, Pillager, Ravager, Vindicator, Illusioner and Witch.
+
+### Shield Slam
+**Type**: Normal  
+**Description:** Melee attacking mobs are knocked back when blocked.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 2  
+**Can be applied to:** Shield  
+**Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
+**Incompatibilities:** -  
+**Details:** Doesn't work against players. Also available in enchanting table, but shields in vanilla can't be enchanted in it.
 
 ### Shock Dampener
 **Type**: Masterwork  
 **Description:** Completely negates damage from kinetic energy, falling stalactites, anvils and blocks.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 16  
+**Enchantment Cost:** 8  
 **Can be applied to:** Any Helmet  
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
@@ -359,7 +399,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Decreases the size of the user.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 8  
+**Enchantment Cost:** 4  
 **Can be applied to:** Any Chestplate, Elytra  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -369,7 +409,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants slow falling.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 8  
+**Enchantment Cost:** 4  
 **Can be applied to:** Any Chestplate  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -378,7 +418,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Sacrificial  
 **Description:** Every 6 seconds, the user's life is drained to grant a soul stack.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Leggings  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -388,7 +428,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Sacrificial  
 **Description:** Attacking drains life from the user to grant one soul stack. At 5 stacks, souls are channeled into the next attack, multiplying the damage.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident, Bow, Crossbow   
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Swirling  
@@ -398,7 +438,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases user's maximum soul capacity.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Chestplate  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -408,7 +448,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases knockback resistance.  
 **Maximum Level:** 4  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Boots  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -418,17 +458,17 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Attacking grants a chance to cause a swirling attack, damaging all enemies around the victim.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 8  
+**Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Soul Rend  
-**Details:** The chance of swirling attack is +4% per level. The swirling attack radius is 5 blocks. Attacking a hostile mob will only damage hostile mobs. Attacking a neutral mob (Enderman, Piglin for example) will only damage neutral mobs that are angry towards the user. Attacking a passive mob will only damage passive mobs that are not owned by the user. This will not trigger most on-hit effects.
+**Details:** The chance of swirling attack is +4% per level. The swirling attack radius is 5 blocks. Attacking a hostile mob will only damage hostile mobs. Attacking a neutral mob (Enderman, Piglin for example) will only damage neutral mobs that are angry towards the user. Attacking a passive mob will only damage passive mobs that are not owned by the user. This will not trigger most on-hit effects and enchantments.
 
 ### Thermal Plating
 **Type**: Normal  
 **Description:** Grants fire resistance when all armor pieces are enchanted.  
 **Maximum Level:** 1  
-**Enchantment Cost:** 8  
+**Enchantment Cost:** 4  
 **Can be applied to:** Any Armor  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
@@ -437,17 +477,17 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases damage against Nether based mobs.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Voidfused  
+**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Voidfused, Diverse Slayer  
 **Details:** The damage is increased by +2.5 per level. The Nether mobs are Blaze, Enderman, Ghast, Hoglin, Magma Cube, Piglin, Piglin Brute, Skeleton, Strider, Wither, Wither Skeleton, Zombified Piglin and Zoglin.
 
 ### Traveler
 **Type**: Normal  
 **Description:** Increases movement speed.  
 **Maximum Level:** 5  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Leggings  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** -  
@@ -457,7 +497,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants a chance to leech life from the victim on hit.  
 **Maximum Level:** 3  
-**Enchantment Cost:** 8  
+**Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** Cleansing, Devouring, Icy, Weakening  
@@ -467,7 +507,7 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Grants a chance to inflict poison to the victim on hit.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** Decaying, Fire Aspect  
@@ -477,17 +517,17 @@ The data pack adds 50 new enchantments to improve gameplay experience;
 **Type**: Normal  
 **Description:** Increases damage against End based mobs.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 2  
+**Enchantment Cost:** 1  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Torment  
+**Incompatibilities:** Bane of Arthropods, Sharpness, Smite, Impaling, Density, Breach, Blessing of Kings, Combustion, Torment, Diverse Slayer  
 **Details:** The damage is increased by +2.5 per level. The End mobs are Ender Dragon, Enderman, Endermite and Shulker. 
 
 ### Weakening
 **Type**: Normal  
 **Description:** Grants a chance to weaken the victim on hit.  
 **Maximum Level:** 10  
-**Enchantment Cost:** 4  
+**Enchantment Cost:** 2  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
 **Incompatibilities:** Cleansing, Devouring, Icy, Vampiric Bite  
