@@ -130,7 +130,7 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 
 ### Devouring
 **Type**: Normal  
-**Description:** Grants a chance to consume the remainings of the victim on death, feeding the user. 
+**Description:** Grants a chance to consume the remainings of the victim on death, feeding the user.  
 **Maximum Level:** 10  
 **Enchantment Cost:** 4  
 **Can be applied to:** Any Sword, Any Axe, Mace, Trident  
