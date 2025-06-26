@@ -1,4 +1,4 @@
-The data pack adds 54 new enchantments to improve gameplay experience;
+The data pack adds 56 new enchantments to improve gameplay experience;
 
 ### Air Burst
 **Type**: Normal  
@@ -157,6 +157,16 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Can be obtained from:** Very rarely by spending 3 levels on Enchanting Table  
 **Incompatibilities:** -  
 **Details:** Mob damage: 4 hearts (8 hitpoints), Player damage: 2 hearts (4 hitpoints). This applies Glowing effect to the targets for 2 seconds. Additionally, inflicts Slowness effect to non-player targets for 2 seconds. Hunter's Eye triggers when a target is killed, applying Glowing effect for 2 seconds to all possible targets within light beam reach. The beam of light travels 10 blocks per level, then disappears. Only works on spectral arrows with fully charged shots.  
+
+### Earthly Gatherer
+**Type**: Normal  
+**Description:** Mining certain natural blocks also breaks connected matching blocks.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Pickaxe, Any Axe, Any Shovel, Any Hoe  
+**Can be obtained from:** Enchanting Table, Loot Chests, On Mob Equipment, Villager Trades  
+**Incompatibilities:** Lumberjack, Ore Excavation, Soul Enriching  
+**Details:** Works on Andesite, Blackstone, Blue Ice, Bone block, Brain Coral Block, Bubble Coral Block, Calcite, Clay, Crying Obsidian, Dead Brain Coral Block, Dead Bubble Coral Block, Dead Fire Coral Block, Dead Horn Coral Block, Dead Tube Coral Block, Diorite, Dripstone Block, Fire Coral Block, Glowstone, Granite, Gravel, Horn Coral Block, Ice, Magma Block, Melon, Mud, Obsidian, Packed Ice, Pointed Dripstone, Pumpkin, Red Sand, Sand, Soul Sand, Soul Soil, Tube Coral Block, Tuff. Block drops will be gathered at the broken block for easier item collecting. Damages the tool for each broken block. Durability loss can be negated with other enchantments. Stops working at 1 durability to prevent unintended tool loss. Sneaking temporarily disables the enchantment. All connected matching blocks within 10 blocks circular area centered around the origin block will be broken.  
 
 ### Enlarged
 **Type**: Normal  
@@ -334,8 +344,8 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 2  
 **Can be applied to:** Any Axe  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** -  
-**Details:** Compatible with all vanilla trees, including nether and mushroom trees. The enchantment is temporarily disabled while sneaking. The angle of the user affects where the drops will fall. All connected matching blocks within 15x32x15 cubic area centered around the origin block will be broken. These blocks are defined by block tags which can be modified. 
+**Incompatibilities:** Ore Excavation, Soul Enriching, Earthly Gatherer  
+**Details:** Compatible with all vanilla trees, including nether and mushroom trees. Damages the tool for each broken log or mushroom block. Durability loss can be negated with other enchantments. Stops working at 1 durability to prevent unintended tool loss. The enchantment is temporarily disabled while sneaking. The angle of the user affects where the drops will fall. All connected matching blocks within 15x32x15 cubic area centered around the origin block will be broken. These blocks are defined by block tags which can be modified. 
 
 ### Ore Excavation
 **Type**: Normal  
@@ -344,8 +354,8 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Enchantment Cost:** 2  
 **Can be applied to:** Any Pickaxe  
 **Can be obtained from:** Enchanting Table, Loot Chests, Villager Trades  
-**Incompatibilities:** -  
-**Details:** Works on all vanilla ores and amethyst cluster. The enchantment is temporarily disabled while sneaking. Block drops will be gathered at the broken block for easier item collecting. All connected matching blocks within 10 blocks circular area centered around the origin block will be broken.  
+**Incompatibilities:** Lumberjack, Soul Enriching, Earthly Gatherer  
+**Details:** Works on all vanilla ores and amethyst cluster. Damages the tool for each broken ore. Durability loss can be negated with other enchantments. Stops working at 1 durability to prevent unintended tool loss. The enchantment is temporarily disabled while sneaking. Block drops will be gathered at the broken block for easier item collecting. All connected matching blocks within 10 blocks circular area centered around the origin block will be broken.  
 
 ### Prosperous
 **Type**: Normal  
@@ -415,6 +425,16 @@ The data pack adds 54 new enchantments to improve gameplay experience;
 **Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
 **Incompatibilities:** -  
 **Details:** Every 4 seconds, slow falling effect will be granted for 17 seconds.
+
+### Soul Enriching
+**Type**: Sacrificial  
+**Description:** Mining ores drains life from the user to grant a soul stack. At 5 stacks, souls enrich the next mined ore, tripling the yield.  
+**Maximum Level:** 1  
+**Enchantment Cost:** 2  
+**Can be applied to:** Any Pickaxe  
+**Can be obtained from:** Loot Chests, On Mob Equipment, Villager Trades  
+**Incompatibilities:** Silk Touch, Lumberjack, Ore Excavation and Earthly Gatherer  
+**Details:** Drained life is 0.5 heart. Works on amethyst cluster and all vanilla ores except ancient debris.
 
 ### Soul Exchange
 **Type**: Sacrificial  
